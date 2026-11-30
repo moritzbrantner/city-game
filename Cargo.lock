@@ -689,7 +689,7 @@ dependencies = [
 [[package]]
 name = "moenarch-geo-core"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/geo-analysis.git?rev=c01e31c439196d5402d65487e9c387bfa57ab795#c01e31c439196d5402d65487e9c387bfa57ab795"
+source = "git+https://github.com/moritzbrantner/geo-analysis.git?rev=4afb730e34b2fd07ad31a9ea0fcb0d537f61134a#4afb730e34b2fd07ad31a9ea0fcb0d537f61134a"
 dependencies = [
  "moritzbrantner-runtime-core",
  "serde",
@@ -699,7 +699,7 @@ dependencies = [
 [[package]]
 name = "moenarch-geo-grid"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/geo-analysis.git?rev=c01e31c439196d5402d65487e9c387bfa57ab795#c01e31c439196d5402d65487e9c387bfa57ab795"
+source = "git+https://github.com/moritzbrantner/geo-analysis.git?rev=4afb730e34b2fd07ad31a9ea0fcb0d537f61134a#4afb730e34b2fd07ad31a9ea0fcb0d537f61134a"
 dependencies = [
  "geo",
  "h3o",
@@ -710,7 +710,7 @@ dependencies = [
 [[package]]
 name = "moenarch-geo-io-geojson"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/geo-analysis.git?rev=c01e31c439196d5402d65487e9c387bfa57ab795#c01e31c439196d5402d65487e9c387bfa57ab795"
+source = "git+https://github.com/moritzbrantner/geo-analysis.git?rev=4afb730e34b2fd07ad31a9ea0fcb0d537f61134a#4afb730e34b2fd07ad31a9ea0fcb0d537f61134a"
 dependencies = [
  "geojson",
  "moenarch-geo-core",
@@ -723,7 +723,7 @@ dependencies = [
 [[package]]
 name = "moenarch-geo-io-osm"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/geo-analysis.git?rev=c01e31c439196d5402d65487e9c387bfa57ab795#c01e31c439196d5402d65487e9c387bfa57ab795"
+source = "git+https://github.com/moritzbrantner/geo-analysis.git?rev=4afb730e34b2fd07ad31a9ea0fcb0d537f61134a#4afb730e34b2fd07ad31a9ea0fcb0d537f61134a"
 dependencies = [
  "base64",
  "moenarch-geo-core",
