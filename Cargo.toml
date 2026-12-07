@@ -18,7 +18,7 @@ geo-io-osm = { package = "moenarch-geo-io-osm", git = "https://github.com/moritz
 protobuf = "=3.7.2"
 osmpbfreader = "=0.19.1"
 serde = { version = "=1.0.229", features = ["derive"] }
-serde-json = { package = "serde_json", version = "=1.0.154" }
+serde-json = { package = "serde_json", version = "=1.0.157" }
 sha2 = "=0.11.3"
 three-d-camera = { git = "https://github.com/moritzbrantner/3d-lab.git", rev = "ea4de1c23f0514286e8c6f92bca616c57b321588" }
 three-d-core = { git = "https://github.com/moritzbrantner/3d-lab.git", rev = "ea4de1c23f0514286e8c6f92bca616c57b321588" }
