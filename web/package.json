@@ -10,6 +10,6 @@
     "test:picking-wasm": "node ../scripts/picking-smoke.mjs public/city-game-core.wasm"
   },
   "dependencies": {
-    "@moritzbrantner/three-d-renderer": "github:moritzbrantner/3d-lab#a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e"
+    "@moritzbrantner/three-d-renderer": "github:moritzbrantner/3d-lab#f814fa929f7079089c1a730b2262de2e8b7e4de0"
   }
 }
