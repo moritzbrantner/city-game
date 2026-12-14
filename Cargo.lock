@@ -770,7 +770,7 @@ dependencies = [
 [[package]]
 name = "moenarch-geo-core"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/geo-analysis.git?rev=ff1c8b0e838827e66fc8664d1770c9ac24e28f51#ff1c8b0e838827e66fc8664d1770c9ac24e28f51"
+source = "git+https://github.com/moritzbrantner/geo-analysis.git?rev=e3bcc67d60f3debbac2c93bc13328c25c1187db3#e3bcc67d60f3debbac2c93bc13328c25c1187db3"
 dependencies = [
  "moritzbrantner-runtime-core",
  "serde",
@@ -780,7 +780,7 @@ dependencies = [
 [[package]]
 name = "moenarch-geo-grid"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/geo-analysis.git?rev=ff1c8b0e838827e66fc8664d1770c9ac24e28f51#ff1c8b0e838827e66fc8664d1770c9ac24e28f51"
+source = "git+https://github.com/moritzbrantner/geo-analysis.git?rev=e3bcc67d60f3debbac2c93bc13328c25c1187db3#e3bcc67d60f3debbac2c93bc13328c25c1187db3"
 dependencies = [
  "geo 0.34.0",
  "h3o",
@@ -791,7 +791,7 @@ dependencies = [
 [[package]]
 name = "moenarch-geo-io-geojson"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/geo-analysis.git?rev=ff1c8b0e838827e66fc8664d1770c9ac24e28f51#ff1c8b0e838827e66fc8664d1770c9ac24e28f51"
+source = "git+https://github.com/moritzbrantner/geo-analysis.git?rev=e3bcc67d60f3debbac2c93bc13328c25c1187db3#e3bcc67d60f3debbac2c93bc13328c25c1187db3"
 dependencies = [
  "geojson",
  "moenarch-geo-core",
@@ -804,7 +804,7 @@ dependencies = [
 [[package]]
 name = "moenarch-geo-io-osm"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/geo-analysis.git?rev=ff1c8b0e838827e66fc8664d1770c9ac24e28f51#ff1c8b0e838827e66fc8664d1770c9ac24e28f51"
+source = "git+https://github.com/moritzbrantner/geo-analysis.git?rev=e3bcc67d60f3debbac2c93bc13328c25c1187db3#e3bcc67d60f3debbac2c93bc13328c25c1187db3"
 dependencies = [
  "base64",
  "moenarch-geo-core",
@@ -1395,7 +1395,7 @@ dependencies = [
 [[package]]
 name = "three-d-animation"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/3d-lab.git?rev=a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e#a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e"
+source = "git+https://github.com/moritzbrantner/3d-lab.git?rev=371d7059626f0a4730bcb4d5881802f1f07965db#371d7059626f0a4730bcb4d5881802f1f07965db"
 dependencies = [
  "three-d-core",
 ]
@@ -1403,7 +1403,7 @@ dependencies = [
 [[package]]
 name = "three-d-camera"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/3d-lab.git?rev=a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e#a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e"
+source = "git+https://github.com/moritzbrantner/3d-lab.git?rev=371d7059626f0a4730bcb4d5881802f1f07965db#371d7059626f0a4730bcb4d5881802f1f07965db"
 dependencies = [
  "three-d-animation",
  "three-d-core",
@@ -1412,7 +1412,7 @@ dependencies = [
 [[package]]
 name = "three-d-core"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/3d-lab.git?rev=a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e#a13cbdb344aeed1a5e3a45cfb6d259484ca6b07e"
+source = "git+https://github.com/moritzbrantner/3d-lab.git?rev=371d7059626f0a4730bcb4d5881802f1f07965db#371d7059626f0a4730bcb4d5881802f1f07965db"
 
 [[package]]
 name = "tiny-keccak"
