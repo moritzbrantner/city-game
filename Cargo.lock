@@ -1395,7 +1395,7 @@ dependencies = [
 [[package]]
 name = "three-d-animation"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/3d-lab.git?rev=371d7059626f0a4730bcb4d5881802f1f07965db#371d7059626f0a4730bcb4d5881802f1f07965db"
+source = "git+https://github.com/moritzbrantner/3d-lab.git?rev=c563345ac50daaaf928d8dfe8d9479e52bc80412#c563345ac50daaaf928d8dfe8d9479e52bc80412"
 dependencies = [
  "three-d-core",
 ]
@@ -1403,7 +1403,7 @@ dependencies = [
 [[package]]
 name = "three-d-camera"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/3d-lab.git?rev=371d7059626f0a4730bcb4d5881802f1f07965db#371d7059626f0a4730bcb4d5881802f1f07965db"
+source = "git+https://github.com/moritzbrantner/3d-lab.git?rev=c563345ac50daaaf928d8dfe8d9479e52bc80412#c563345ac50daaaf928d8dfe8d9479e52bc80412"
 dependencies = [
  "three-d-animation",
  "three-d-core",
@@ -1412,7 +1412,7 @@ dependencies = [
 [[package]]
 name = "three-d-core"
 version = "0.1.0"
-source = "git+https://github.com/moritzbrantner/3d-lab.git?rev=371d7059626f0a4730bcb4d5881802f1f07965db#371d7059626f0a4730bcb4d5881802f1f07965db"
+source = "git+https://github.com/moritzbrantner/3d-lab.git?rev=c563345ac50daaaf928d8dfe8d9479e52bc80412#c563345ac50daaaf928d8dfe8d9479e52bc80412"
 
 [[package]]
 name = "tiny-keccak"

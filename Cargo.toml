@@ -20,5 +20,5 @@ osmpbfreader = "=0.19.1"
 serde = { version = "=1.0.230", features = ["derive"] }
 serde-json = { package = "serde_json", version = "=1.0.157" }
 sha2 = "=0.11.3"
-three-d-camera = { git = "https://github.com/moritzbrantner/3d-lab.git", rev = "371d7059626f0a4730bcb4d5881802f1f07965db" }
-three-d-core = { git = "https://github.com/moritzbrantner/3d-lab.git", rev = "371d7059626f0a4730bcb4d5881802f1f07965db" }
+three-d-camera = { git = "https://github.com/moritzbrantner/3d-lab.git", rev = "c563345ac50daaaf928d8dfe8d9479e52bc80412" }
+three-d-core = { git = "https://github.com/moritzbrantner/3d-lab.git", rev = "c563345ac50daaaf928d8dfe8d9479e52bc80412" }
