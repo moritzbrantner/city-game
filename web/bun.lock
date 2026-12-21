@@ -5,12 +5,12 @@
     "": {
       "name": "city-game-foundation-web",
       "dependencies": {
-        "@moritzbrantner/three-d-renderer": "github:moritzbrantner/3d-lab#f814fa929f7079089c1a730b2262de2e8b7e4de0",
+        "@moritzbrantner/three-d-renderer": "github:moritzbrantner/3d-lab#7781efeb796a7783bc3a277bedb3cad2ccd77149",
       },
     },
   },
   "packages": {
-    "@moritzbrantner/three-d-renderer": ["@moritzbrantner/three-d-renderer@github:moritzbrantner/3d-lab#f814fa9", { "dependencies": { "three": "0.187.0" } }, "moritzbrantner-3d-lab-f814fa9", "sha512-z+ttMl7oSWGIsIwoqJZ6Gh1tvuElO6ZaSUnrbRgbONtRYrhmUEpZlBVs3JbTNe/2GnReNKhDuuyQCwUkmWYDAA=="],
+    "@moritzbrantner/three-d-renderer": ["@moritzbrantner/three-d-renderer@github:moritzbrantner/3d-lab#7781efe", { "dependencies": { "three": "0.187.0" } }, "moritzbrantner-3d-lab-7781efe", "sha512-xN7ujHI70cpLztHc7/Dhz2GK8c0M17xgvzqfcNwCoceaxN+pJw7PGgrTZprDmCCTUNN8XIsvhXG5dtzpNMp11w=="],
 
     "three": ["three@0.187.0", "", {}, "sha512-Qiu7R+Cmh8CstZsY1uJOSWnVlfo7ZtNLV7mF8Jltk3LB3AtDu9cRZlcnRKkAk8Y4z6KKw35z7Y7Urd7jWY8etA=="],
   }
